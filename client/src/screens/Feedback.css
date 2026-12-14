@@ -1,0 +1,18 @@
+/* Feedback history: jump to date */
+.fb-datebar { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; padding: 10px;
+  border: 1px solid rgba(0, 212, 255, .3); background: rgba(0, 212, 255, .05); }
+.fb-datebar label { font-size: 14px; }
+.fb-datebar input[type="date"] { margin: 0; color-scheme: dark; cursor: pointer; }
+.fb-datenav { display: flex; gap: 8px; }
+.fb-datenav .mini { flex: 1; min-height: 38px; }
+.fb-count { margin: 2px 0 0; }
+
+.fb-scroll { position: relative; max-height: 420px; overflow-y: auto; padding-right: 4px;
+  scrollbar-width: thin; scrollbar-color: var(--blue) transparent; }
+
+.fb-missing { text-align: center; padding: 28px 16px; }
+.fb-missing h3 { margin-top: 0; color: var(--blue); }
+.fb-missing-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 14px; }
+.fb-missing-actions .btn { width: auto; margin-top: 0; padding: 10px 16px; }
+
+.fb-day-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
